@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-16",
+  "paragraphs": [
+    [
+      {
+        "text": "The component is no longer the unit of a design system."
+      }
+    ],
+    [
+      {
+        "text": "Vercel shipped "
+      },
+      {
+        "text": "UI SDK",
+        "href": "https://ui-sdk.dev/"
+      },
+      {
+        "text": " this week: more than fifty behaviors like popup, selection and typeahead, with no styles at all. An agent picks the pieces it needs and builds a Select, a combobox, or something nobody has named yet."
+      }
+    ],
+    [
+      {
+        "text": "shadcn",
+        "href": "https://x.com/shadcn/status/2121778646956343344"
+      },
+      {
+        "text": " made the case plainly. Your agent might draw a calendar to pick a date, and mine might draw a text field. The screens can differ as long as the behaviors match."
+      }
+    ],
+    [
+      {
+        "text": "Agents also use what they build. In "
+      },
+      {
+        "text": "one test",
+        "href": "https://x.com/saifcodes_exe/status/2121323444600291502"
+      },
+      {
+        "text": ", an agent finished the same tasks 43% faster on the behavior-built page, with 74% fewer tool calls."
+      }
+    ],
+    [
+      {
+        "text": "That moves our job. For a decade we drew screens and froze them into components. Now the screen is disposable and the behavior is the contract."
+      }
+    ],
+    [
+      {
+        "text": "Focus order, dismissal, what Escape does, what happens on a slow network. That is where consistency lives now, and most of us stopped looking there years ago."
+      }
+    ],
+    [
+      {
+        "text": "Stop specifying screens. Specify how things behave."
+      }
+    ]
+  ]
+}
