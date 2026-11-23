@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-23",
+  "paragraphs": [
+    [
+      {
+        "text": "Your next user can't see your interface, so design what it can do."
+      }
+    ],
+    [
+      {
+        "text": "Vercel",
+        "href": "https://x.com/vercel/status/2122397118426181962"
+      },
+      {
+        "text": " said it plainly this week: your next users are agents, and evals are how you build for them. "
+      },
+      {
+        "text": "Guillermo Rauch",
+        "href": "https://x.com/rauchg/status/2122415506451841215"
+      },
+      {
+        "text": " went further. User interviews give way to evals."
+      }
+    ],
+    [
+      {
+        "text": "shadcn",
+        "href": "https://x.com/shadcn/status/2123473765803888785"
+      },
+      {
+        "text": " is building the other half. In UI SDK, each primitive declares actions that tell agents what they can and can't do. Every change records who made it, you or the agent."
+      }
+    ],
+    [
+      {
+        "text": "That moves the design work. A button used to be a shape and a state. Now it is also a verb with permissions, and someone has to name it, scope it, and decide what undo means."
+      }
+    ],
+    [
+      {
+        "text": "The screen doesn't go away. "
+      },
+      {
+        "text": "Karri Saarinen",
+        "href": "https://x.com/karrisaarinen/status/2122919911819538724"
+      },
+      {
+        "text": " still bets on focused apps with agents working alongside, and so do I. But the screen is now the second thing you design."
+      }
+    ],
+    [
+      {
+        "text": "Name the verbs first. Draw the pixels second."
+      }
+    ]
+  ]
+}
