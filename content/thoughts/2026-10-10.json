@@ -3,7 +3,12 @@
   "paragraphs": [
     [
       {
-        "text": "A chat box is not a finished product."
+        "text": "A chat box is a fine place to start and a bad place to finish."
+      }
+    ],
+    [
+      {
+        "text": "Open almost any AI product this year and you land in the same spot: an empty box and a blinking cursor. It's a reasonable first move. I just don't think it's where these products end up."
       }
     ],
     [
@@ -12,33 +17,36 @@
         "href": "https://www.lukew.com/ff/2166/the-convergence-of-design"
       },
       {
-        "text": " lined up TVs, phones, and cars: once the purpose is clear, the object gets out of the way. Software isn’t waiting decades for that. A few years after ChatGPT, a lot of apps are already just a chat box."
+        "text": " made a nice comparison recently. He lined up TVs, phones and cars, and showed how each one gets out of the way once everyone agrees what it's for. Software is doing that in a few years instead of a few decades, which is how so many apps ended up as a chat box."
       }
     ],
     [
       {
-        "text": "Four days earlier he wrote the other half: chat falls apart once agents start managing agents. You need the plan, the diagram, a before and after. "
+        "text": "Four days earlier, he wrote the other half: chat falls apart once agents start managing other agents. At that point you want the plan, the diagram, the before and after. "
       },
       {
         "text": "Alan Yahya",
         "href": "https://lexifina.com/blog/agent-guis"
       },
       {
-        "text": " calls the usual chat window a log. The agent does the work somewhere you can’t see, and that gap is the actual design problem."
+        "text": " calls the usual chat window a log, a record of work that happened somewhere you couldn't see."
       }
     ],
     [
+      {
+        "text": "That hidden part is the design problem I keep coming back to. When "
+      },
       {
         "text": "Caleb Sponheim",
         "href": "https://www.nngroup.com/articles/ai-assistant-context/"
       },
       {
-        "text": " looked at the new Siri and skipped past the intelligence to the more interesting part. The phone already has the context. What people still need is to see where the assistant’s reach ends."
+        "text": " looked at the new Siri, he skipped past how smart it is. The phone already has the context. What people still need is to see where the assistant's reach ends."
       }
     ],
     [
       {
-        "text": "Chat is a fine place to start. It’s a bad place to leave the work."
+        "text": "Start in the chat. Just don't leave the work there."
       }
     ]
   ]

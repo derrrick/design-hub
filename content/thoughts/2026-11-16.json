@@ -3,7 +3,12 @@
   "paragraphs": [
     [
       {
-        "text": "The component is no longer the unit of a design system."
+        "text": "I don't think the component is the unit of a design system anymore."
+      }
+    ],
+    [
+      {
+        "text": "For about a decade, the job went like this: draw the screens, find the repeated parts, freeze them into components, write the docs. That loop is starting to break."
       }
     ],
     [
@@ -15,7 +20,7 @@
         "href": "https://ui-sdk.dev/"
       },
       {
-        "text": " this week: more than fifty behaviors like popup, selection and typeahead, with no styles at all. An agent picks the pieces it needs and builds a Select, a combobox, or something nobody has named yet."
+        "text": ", more than fifty behaviors like popup, selection and typeahead, with no styles at all. An agent picks the pieces it needs and builds a Select, a combobox, or something nobody has named yet."
       }
     ],
     [
@@ -24,12 +29,12 @@
         "href": "https://x.com/shadcn/status/2121778646956343344"
       },
       {
-        "text": " made the case plainly. Your agent might draw a calendar to pick a date, and mine might draw a text field. The screens can differ as long as the behaviors match."
+        "text": " explained why that's fine. Your agent might draw a calendar to pick a date, and mine might draw a text field. The screens can differ as long as the behaviors match."
       }
     ],
     [
       {
-        "text": "Agents also use what they build. In "
+        "text": "Agents use what they build, too. In "
       },
       {
         "text": "one test",
@@ -41,12 +46,7 @@
     ],
     [
       {
-        "text": "That moves our job. For a decade we drew screens and froze them into components. Now the screen is disposable and the behavior is the contract."
-      }
-    ],
-    [
-      {
-        "text": "Focus order, dismissal, what Escape does, what happens on a slow network. That is where consistency lives now, and most of us stopped looking there years ago."
+        "text": "So the screen becomes disposable and the behavior becomes the contract: focus order, dismissal, what Escape does, what happens on a slow network. Most of us stopped looking closely at those years ago. That's where consistency lives now."
       }
     ],
     [

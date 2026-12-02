@@ -3,15 +3,18 @@
   "paragraphs": [
     [
       {
-        "text": "Building got cheap, but watching people didn’t."
+        "text": "Building got cheap. Watching people use it didn't."
       }
     ],
     [
       {
-        "text": "Agents can make almost anything now. That moves the bottleneck from making to knowing what’s worth making, and you only learn that from real use."
+        "text": "Agents can make almost anything now, which sounds like it should make the hard part easier. Mostly it moves it. The question stops being how to make the thing and becomes whether it was worth making, and you only find that out from real use."
       }
     ],
     [
+      {
+        "text": "Two people I pay attention to disagree about how to find out. "
+      },
       {
         "text": "Guillermo Rauch",
         "href": "https://x.com/rauchg/status/2118777039226642547"
@@ -24,22 +27,22 @@
         "href": "https://x.com/karrisaarinen/status/2119109748129947695"
       },
       {
-        "text": " would rather look out the window and see how people use the product, with metrics as a secondary guide."
+        "text": " would rather look out the window and see how people actually use the product, with metrics as a secondary guide."
       }
     ],
     [
       {
-        "text": "Both want the same input, and I side with Karri on the order. Traces show what people did. Watching shows what they meant."
+        "text": "They want the same input, and I'm with Karri on the order. Traces tell you what people did. Watching tells you what they meant."
       }
     ],
     [
       {
-        "text": "An agent can clear every issue in a trace and still polish the wrong thing. Rauch says it himself: you can burn tokens on optimizations no one will care about."
+        "text": "An agent can clear every issue in a trace and still polish the wrong thing. Rauch says as much himself: you can burn tokens on optimizations no one will care about."
       }
     ],
     [
       {
-        "text": "So the designer’s week changes. Less time in the file. More time next to someone using the thing."
+        "text": "So the designer's week should look different. Less time in the file, more time sitting next to someone using the thing."
       }
     ],
     [

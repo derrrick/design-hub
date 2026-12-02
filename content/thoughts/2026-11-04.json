@@ -3,17 +3,17 @@
   "paragraphs": [
     [
       {
-        "text": "The handoff is dead, but the sign-off isn’t."
+        "text": "The handoff is going away. The sign-off shouldn't."
       }
     ],
     [
       {
-        "text": "Products rarely broke in the design file or in the repo. They broke in the gap between them, where a spec became a ticket and a detail became a nice-to-have."
+        "text": "Think about the last thing that shipped wrong. It probably didn't break in the design file or in the repo. It broke somewhere in between, where a spec turned into a ticket and a detail turned into a nice-to-have."
       }
     ],
     [
       {
-        "text": "That gap is closing from both sides. "
+        "text": "That in-between is shrinking from both sides. "
       },
       {
         "text": "Figma's 2026 AI report",
@@ -32,29 +32,24 @@
     ],
     [
       {
-        "text": "Crossing the line is not the same as owning what sits on the other side. At "
+        "text": "That's good news. But crossing the line is different from owning what's on the other side. When every designer at "
       },
       {
         "text": "Hinge Health",
         "href": "https://rnd.hingehealth.com/blog/how-100-of-our-designers-shipped-production-code-within-one-month"
       },
       {
-        "text": ", every designer shipped a pull request within a month, and engineers reviewed each one like any other code."
+        "text": " shipped a pull request within a month, engineers still reviewed each one like any other code, and that's the detail I'd copy."
       }
     ],
     [
       {
-        "text": "That is the model. Anyone starts. The expert signs off."
+        "text": "So here's the model I'd bet on. Anyone can start, and the person who knows the territory signs off. An engineer's rough screen gets a designer's finish, and a designer's pull request gets an engineer's review."
       }
     ],
     [
       {
-        "text": "An engineer's rough screen gets a designer's finish. A designer's pull request gets an engineer's review. Nobody rebuilds a copy of anyone's work."
-      }
-    ],
-    [
-      {
-        "text": "Start anywhere. Ship through the owner."
+        "text": "Start anywhere. Ship through the person who owns it."
       }
     ]
   ]

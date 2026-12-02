@@ -189,11 +189,11 @@ export function assess(paragraphs, allow) {
   if (banned) return `banned phrase: ${banned}`;
 
   const total = words(paragraphs.join(" "));
-  if (total < 100 || total > 180) return `note is ${total} words`;
+  if (total < 100 || total > 250) return `note is ${total} words`;
 
   const first = plain(paragraphs[0]);
-  if (numberedLines(paragraphs[0]) || sentences(paragraphs[0]).length !== 1) {
-    return "the first line must be one sentence";
+  if (numberedLines(paragraphs[0]) || paragraphs[0].includes("\n") || sentences(paragraphs[0]).length > 2) {
+    return "the first line must be one line of one or two sentences";
   }
   if (first.length > 90) return "the first line is too long for the list";
 
@@ -207,7 +207,7 @@ export function assess(paragraphs, allow) {
       if (list.length > 3) return "a numbered list is only for two or three options";
     } else if (paragraph !== paragraphs[0] && paragraph !== last) {
       const count = sentences(paragraph).length;
-      if (count < 1 || count > 3) return `a paragraph is ${count} sentences`;
+      if (count < 1 || count > 4) return `a paragraph is ${count} sentences`;
     }
     for (const match of paragraph.matchAll(LINK)) {
       links += 1;
@@ -396,15 +396,15 @@ function allowlist({ posts, bookmarks, web }) {
 
 const SYSTEM = `You write Design thoughts, a weekly note on a personal site about product design.
 
-Write the way Cory Etzkorn writes a short essay: one opinion, stated first, then the shortest path to it. Plain words. Short declarative sentences. No hedging and no throat-clearing.
+Write like a person talking to a peer across a table: one clear opinion, told warmly. Mix long, winding sentences with short ones. Open with a moment the reader has lived (a scene, a confession, a question), then bring in the evidence. Admitting you don't have a tidy answer is fine. Avoid stock constructions: "X isn't Y. It's Z.", lists of three, and closers written to sound like a quote. Never invent a personal story or experience for the author.
 
 Shape, with a blank line between blocks:
-- The first block is one sentence. It is the point of view. The home page list shows this sentence, so keep it under 90 characters.
-- Then short paragraphs of one to three sentences.
+- The first block is one line, one or two sentences. It is the point of view. The home page list shows it, so keep it under 90 characters.
+- Then paragraphs of one to four sentences.
 - A numbered list only when you are genuinely naming two or three options. Put the items in one block, one per line, starting at "1. ". Otherwise no bullets and no headings.
 - The last block is one line, the takeaway. Two short sentences on that line are fine, as in "Build less. Mean more."
 
-The whole note is 100 to 180 words.
+The whole note is 100 to 250 words.
 
 First person is fine. Do not mention this file, this pass, the prompt, or that you are summarizing a feed. Do not write a literary flourish. Never write "with a knife in it" or "a costume of".
 

@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { BackLink, SiteFooter } from "@/components/back-link";
 import { DesignThought } from "@/components/design-thought";
 import { NoteRows } from "@/components/note-rows";
-import { formatNoteDate, isIsoDate } from "@/lib/format";
+import { isIsoDate } from "@/lib/format";
 import { getThought, headline, listThoughts, readMinutes } from "@/lib/thoughts";
 
 export const revalidate = 3600;
@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ date: str
   if (!thought) return { title: "Notes" };
   return {
     title: headline(thought).replace(/\.$/, ""),
-    description: `A note on design from ${formatNoteDate(date)}.`,
+    description: "A note on product design.",
   };
 }
 
@@ -42,7 +42,6 @@ export default async function ThoughtPage({ params }: { params: Promise<{ date: 
 
       <article className="stack appear" style={{ ["--d" as string]: "80ms" }}>
         <header className="note-head mono">
-          <time dateTime={thought.date}>{formatNoteDate(thought.date)}</time>
           <span>{readMinutes(thought)} min read</span>
         </header>
         <h1 className="title">{headline(thought)}</h1>

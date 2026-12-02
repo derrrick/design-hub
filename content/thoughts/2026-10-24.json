@@ -3,7 +3,7 @@
   "paragraphs": [
     [
       {
-        "text": "Saved time is not the work."
+        "text": "AI is saving us time, and we're spending it in the wrong place."
       }
     ],
     [
@@ -12,16 +12,12 @@
         "href": "https://www.nngroup.com/articles/ai-in-ux-survey-26/"
       },
       {
-        "text": " at NN/g surveyed 521 UX practitioners about AI. Almost everyone has access, and most tasks get faster. But the average sentiment was 3.57 out of 5, and most of the written comments were negative. The telling detail: people use it most for desk work and least for work with actual users."
+        "text": " at NN/g surveyed 521 UX practitioners about AI. Almost everyone has access, and most tasks get faster. You'd expect people to be happy about that. They mostly aren't: average sentiment came in at 3.57 out of 5, and most of the written comments were negative."
       }
     ],
     [
       {
-        "text": "Luke Wroblewski",
-        "href": "https://www.lukew.com/ff/2168/ask-lukew-instant-content-indexing"
-      },
-      {
-        "text": " went after the empty box problem. His site now answers before anyone asks, because the hard part of an AI product is knowing what it can even do. A faster draft doesn’t solve that."
+        "text": "The detail that stuck with me was where it gets used. People reach for AI most for desk work and least for work with actual users. That's the part I'd worry about."
       }
     ],
     [
@@ -30,7 +26,16 @@
         "href": "https://www.seangoedecke.com/software-is-slow-because-of-bad-design-not-slow-languages/"
       },
       {
-        "text": " made a point engineers already know and designers should borrow. Software is slow because of design, not the language. Most of the wait is the database, the disk, or another service. Our process works the same way: a faster tool doesn’t fix a slow decision."
+        "text": " made a point engineers already know, and I think designers should borrow it. Software is usually slow because of its design, not its language, since most of the wait is the database, the disk, or some other service. Our process works the same way. A faster tool doesn't fix a slow decision."
+      }
+    ],
+    [
+      {
+        "text": "Luke Wroblewski",
+        "href": "https://www.lukew.com/ff/2168/ask-lukew-instant-content-indexing"
+      },
+      {
+        "text": " has been working on a different corner of this. His site now answers before anyone asks, because the hard part of an AI product is knowing what it can even do. A faster draft doesn't help with that either."
       }
     ],
     [

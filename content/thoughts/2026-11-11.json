@@ -3,53 +3,53 @@
   "paragraphs": [
     [
       {
-        "text": "Approval turns into rubber-stamping."
+        "text": "I approve things I haven't read, and I suspect you do too."
       }
     ],
     [
       {
-        "text": "Most agent pitches end with a person approving the result. Book the table? Yes. Send the refund? Yes. It sounds like control."
+        "text": "Someone sends you a pull request with forty changed files. You scroll, you skim, you type “looks good.” Nothing breaks, which is exactly how the habit sets in."
       }
     ],
     [
       {
-        "text": "In 1983, Lisanne Bainbridge wrote "
+        "text": "There's a paper from 1983 that explains this better than most of what's being written about AI now. Lisanne Bainbridge called it "
       },
       {
         "text": "“Ironies of Automation”",
         "href": "https://carlhendrick.substack.com/p/ai-brain-fry-workslop-and-the-ironies"
       },
       {
-        "text": " about power plants and cockpits. Automation leaves people the hardest leftover tasks, wears down the skills those tasks need, and then asks them to monitor, which is the thing we’re worst at. If the agent is almost always right, your approvals drift toward always and stop meaning anything."
+        "text": ", and she was writing about power plants and cockpits, not chatbots. Her point was that when you automate most of a job, people are left with the hardest bits, slowly lose the skills those bits need, and end up just watching, which happens to be the thing we're worst at."
       }
     ],
     [
       {
-        "text": "The data is catching up. "
+        "text": "You can see it in the numbers now. When "
       },
       {
         "text": "BCG",
         "href": "https://www.bcg.com/news/5march2026-when-using-ai-leads-brain-fry"
       },
       {
-        "text": " surveyed nearly 1,500 workers and found close oversight of AI was the most mentally taxing form of AI work they described. And when Google shows an AI summary, people click a link inside it in "
+        "text": " asked nearly 1,500 workers about AI, keeping a close eye on it was the most draining part of the work they described. And when Google puts an AI summary at the top, people click a link inside it "
       },
       {
-        "text": "about 1% of visits",
+        "text": "about 1% of the time",
         "href": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"
       },
       {
-        "text": ". We don’t check the summary. We trust it."
+        "text": "."
       }
     ],
     [
       {
-        "text": "So the design problem isn’t the approve button. It’s deciding what deserves a person at all, and making the rare moment that does worth their attention."
+        "text": "I don't have a tidy fix. But I'm pretty sure the approve button is the wrong thing to polish. The real question is when a person truly needs to be asked, and how to make that moment feel different enough that they stop and look."
       }
     ],
     [
       {
-        "text": "A system that never asks you to look is training you not to."
+        "text": "If everything asks, nothing gets read."
       }
     ]
   ]

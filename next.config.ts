@@ -33,6 +33,12 @@ const nextConfig: NextConfig = {
       { source: "/slides4", destination: `${V1}/slides4`, permanent: false },
       { source: "/login", destination: `${V1}/login`, permanent: false },
       { source: "/hero-lab", destination: `${V1}/hero-lab`, permanent: false },
+      // Retired notes.
+      ...["2026-10-17", "2026-10-31", "2026-11-05", "2026-11-19", "2026-11-30"].map((date) => ({
+        source: `/thoughts/${date}`,
+        destination: "/thoughts",
+        permanent: true,
+      })),
     ];
   },
 };

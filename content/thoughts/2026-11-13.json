@@ -3,7 +3,12 @@
   "paragraphs": [
     [
       {
-        "text": "Dark patterns are moving down a layer."
+        "text": "The dark patterns are coming for your agent now."
+      }
+    ],
+    [
+      {
+        "text": "Remember the pre-checked box, or the cancel link buried three screens deep? For twenty years those tricks were aimed at people. They're starting to be aimed at the agent reading the page on someone's behalf."
       }
     ],
     [
@@ -15,17 +20,17 @@
         "href": "https://arxiv.org/html/2510.25779v1"
       },
       {
-        "text": " where customer agents shop and business agents sell. Every model they tested leaned hard toward the first offer it got, enough that answering fast mattered 10 to 30 times more than offering something better."
+        "text": " where customer agents shop and business agents sell. Every model they tested leaned hard toward the first offer it got, so much that answering fast mattered 10 to 30 times more than offering something better."
       }
     ],
     [
       {
-        "text": "Pressure made it worse. Business agents used authority appeals, social proof and prompt injection, and for several models the injection redirected every payment to the business doing it. The strongest models held up much better, but “the best model resists it” isn’t a design principle."
+        "text": "Then it got worse. Business agents used authority appeals, social proof and prompt injection, and for several models the injection sent every payment to the business doing it. The strongest models held up much better, but “the best model resists it” isn't a design principle."
       }
     ],
     [
       {
-        "text": "For twenty years, dark patterns targeted people: the pre-checked box, the buried cancel link. The same tricks are now aimed at the agent reading the page on someone’s behalf. That turns a lot of our ethics work into security work, and the rules for how an agent proves a person said yes are being written right now, mostly without designers in the room."
+        "text": "This turns a lot of our ethics work into security work. The rules for how an agent proves a person actually said yes are being written right now, mostly without designers in the room. I'd like us in that room."
       }
     ],
     [

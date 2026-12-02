@@ -1,11 +1,8 @@
 name: Design thought
 
+# The weekly schedule is off. A Claude scheduled task publishes the note now.
+# Manual runs still work from the Actions tab.
 on:
-  schedule:
-    # 14:00 UTC Monday is 7:00am during PDT. 15:00 UTC Monday is 7:00am during PST.
-    # The script publishes only when Pacific time is Monday 7:00am, so one of these is a no-op.
-    - cron: "0 14 * * 1"
-    - cron: "0 15 * * 1"
   workflow_dispatch:
     inputs:
       force:

@@ -80,7 +80,7 @@ export default function HomePage() {
         {notes.length === 0 ? (
           <p className="empty">Nothing published yet. The note lands Monday at 7am PT.</p>
         ) : (
-          <NoteRows thoughts={notes} between dates={false} />
+          <NoteRows thoughts={notes} between />
         )}
         {older > 0 ? (
           <Link href="/thoughts" className="more">

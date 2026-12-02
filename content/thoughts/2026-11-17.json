@@ -3,7 +3,12 @@
   "paragraphs": [
     [
       {
-        "text": "The interface becomes a return value."
+        "text": "The interface is turning into something an agent hands you."
+      }
+    ],
+    [
+      {
+        "text": "You used to open an app to get something done. More and more, the agent does the work somewhere out of sight and hands you a screen only when you need to decide something. That small shift changes a lot."
       }
     ],
     [
@@ -12,29 +17,29 @@
         "href": "https://x.com/rauchg/status/2118856239719608353"
       },
       {
-        "text": " thinks agents that render real UI inside Slack and Teams will become the main way we work with them. He’s right about the direction."
-      }
-    ],
-    [
-      {
-        "text": "The plumbing already exists. In January, "
+        "text": " thinks agents that render real UI inside Slack and Teams will become the main way we work with them, and I think he's right about the direction. The plumbing is already there. In January, "
       },
       {
         "text": "MCP Apps",
         "href": "https://blog.modelcontextprotocol.io/tags/apps/"
       },
       {
-        "text": " became the protocol’s first official extension: a tool can now return an interactive interface that renders inside the conversation. It’s crude, but it changes what an app is. You stop opening a destination. The agent works out of sight and hands you a surface when you need to decide something."
+        "text": " became the protocol's first official extension, so a tool can now return an interactive interface that renders right inside the conversation."
       }
     ],
     [
       {
-        "text": "Most of the screenless hardware bets missed the asymmetry. Input is going post-GUI. Output isn’t. Voice is a great way to say what you want and a poor way to judge a dense result. Your eyes are still the widest channel you have."
+        "text": "It's still crude. But an app stops being a place you go and starts being something you get back."
       }
     ],
     [
       {
-        "text": "The question isn’t what the screen looks like anymore. It’s when you need one, and the least it can show."
+        "text": "Most of the screenless hardware bets missed one thing. Input is moving past the GUI, and output isn't. Voice is a great way to say what you want and a poor way to judge a dense result, and your eyes are still the widest channel you have."
+      }
+    ],
+    [
+      {
+        "text": "Ask when someone needs a screen, and the least it can show."
       }
     ]
   ]
