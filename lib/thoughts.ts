@@ -12,6 +12,8 @@ export type ThoughtSpan = {
 
 export type Thought = {
   date: string;
+  // Editorial grade, 1–10. Unscored notes (new ones) sort above scored ones.
+  score: number | null;
   paragraphs: ThoughtSpan[][];
 };
 
@@ -23,6 +25,7 @@ function readThought(file: string): Thought | null {
   try {
     const raw = JSON.parse(readFileSync(file, "utf8")) as {
       date?: unknown;
+      score?: unknown;
       paragraphs?: unknown;
     };
     if (typeof raw.date !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(raw.date)) return null;
@@ -39,7 +42,8 @@ function readThought(file: string): Thought | null {
       return spans.length > 0 ? [spans] : [];
     });
     if (paragraphs.length === 0) return null;
-    return { date: raw.date, paragraphs };
+    const score = typeof raw.score === "number" && Number.isFinite(raw.score) ? raw.score : null;
+    return { date: raw.date, score, paragraphs };
   } catch {
     return null;
   }
@@ -57,11 +61,20 @@ export function listThoughts(now = new Date()): Thought[] {
   return files
     .map((name) => readThought(path.join(thoughtDir(), name)))
     .filter((thought): thought is Thought => thought !== null && thought.date <= today)
-    .sort((a, b) => (a.date < b.date ? 1 : -1));
+    .sort(byScoreThenDate);
+}
+
+// Highest score first. Unscored notes go on top, newest first, until they're graded.
+// Ties fall back to newest first.
+function byScoreThenDate(a: Thought, b: Thought): number {
+  const sa = a.score ?? Number.POSITIVE_INFINITY;
+  const sb = b.score ?? Number.POSITIVE_INFINITY;
+  if (sa !== sb) return sb - sa;
+  return a.date < b.date ? 1 : -1;
 }
 
 export function getLatestThought(now = new Date()): Thought | null {
-  return listThoughts(now)[0] ?? null;
+  return [...listThoughts(now)].sort((a, b) => (a.date < b.date ? 1 : -1))[0] ?? null;
 }
 
 export function getThought(date: string, now = new Date()): Thought | null {

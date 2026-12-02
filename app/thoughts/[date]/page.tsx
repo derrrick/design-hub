@@ -31,10 +31,10 @@ export default async function ThoughtPage({ params }: { params: Promise<{ date: 
   const thought = getThought(date);
   if (!thought) notFound();
 
+  // "More" follows the list order (by score), wrapping to the top at the end.
   const all = listThoughts();
-  const older = all.filter((item) => item.date < thought.date).slice(0, MORE);
-  const newer = all.filter((item) => item.date > thought.date).slice(-MORE);
-  const showOlder = older.length > 0;
+  const index = all.findIndex((item) => item.date === thought.date);
+  const more = [...all.slice(index + 1), ...all.slice(0, index)].slice(0, MORE);
 
   return (
     <div className="page page--tight">
@@ -48,12 +48,12 @@ export default async function ThoughtPage({ params }: { params: Promise<{ date: 
         <DesignThought thought={thought} />
       </article>
 
-      {showOlder || newer.length > 0 ? (
+      {more.length > 0 ? (
         <section className="section appear" aria-labelledby="more-h" style={{ ["--d" as string]: "160ms" }}>
           <h2 id="more-h" className="label">
-            {showOlder ? "Previous" : "Newer"}
+            More
           </h2>
-          <NoteRows thoughts={showOlder ? older : newer} />
+          <NoteRows thoughts={more} />
         </section>
       ) : null}
 
