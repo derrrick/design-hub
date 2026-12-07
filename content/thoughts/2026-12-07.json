@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-07",
+  "paragraphs": [
+    [
+      {
+        "text": "Working with agents feels like managing, right up until you try to delegate."
+      }
+    ],
+    [
+      {
+        "text": "You hand off a task, come back an hour later, and the thing works. Then you open it up and find the same helper written three times, each a little different, none of them the way you'd have done it."
+      }
+    ],
+    [
+      {
+        "text": "Simon Willison thinks former managers are the ones thriving with coding agents, because "
+      },
+      {
+        "text": "directing the work is suddenly the job",
+        "href": "https://x.com/lennysan/status/2127179231037956572"
+      },
+      {
+        "text": ". I half agree. James Stryker spent five months and more than a thousand agent sessions building "
+      },
+      {
+        "text": "DrawSolve",
+        "href": "https://drawsolve.com/blog/building-with-ai"
+      },
+      {
+        "text": ", and what he found was the opposite of a team. People drift in useful directions, while agents drift the wrong way, so he built systems just to document and enforce every decision."
+      }
+    ],
+    [
+      {
+        "text": "Writing decisions down so they hold is something designers already do, even if we rarely call it management. A spacing scale or a note on when something should animate is a decision written down so someone else can apply it without asking you."
+      }
+    ],
+    [
+      {
+        "text": "Emil Kowalski is doing this in the open. His new "
+      },
+      {
+        "text": "workflows",
+        "href": "https://aiforui.dev/build-something-new"
+      },
+      {
+        "text": " chain his skills in the order he actually works, from trying a few versions to breaking the result with bad data."
+      }
+    ],
+    [
+      {
+        "text": "So I'd stop asking whether designers should manage agents and start asking what your decisions look like on paper. If they only live in your eye, the agent can't hold to them, and you'll be fixing the same drift every week."
+      }
+    ],
+    [
+      {
+        "text": "Write down what you'd otherwise say in the review."
+      }
+    ]
+  ]
+}
