@@ -39,7 +39,7 @@ export default function HomePage() {
 
       <section className="stack appear" aria-label="About" style={{ ["--d" as string]: "130ms" }}>
         <p>
-          I’m a product designer and engineer in the Bay Area. Most recently, I spent seven years with{" "}
+          I’m a product designer in the Bay Area. Most recently, I spent seven years with{" "}
           <ExternalLink href="https://squareup.com/us/en">Square</ExternalLink> designing AI products,
           sales-to-onboarding flows, and self-serve help. Before that,{" "}
           <ExternalLink href="https://about.google/">Google</ExternalLink>,{" "}
