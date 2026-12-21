@@ -9,7 +9,7 @@ import { ExternalLink } from "@/components/external-link";
 import { LocalTime } from "@/components/local-time";
 import { NoteRows } from "@/components/note-rows";
 import { site } from "@/lib/site";
-import { listThoughts } from "@/lib/thoughts";
+import { allThoughts, listThoughts } from "@/lib/thoughts";
 import { experience, sideProjects } from "@/lib/work";
 
 export const revalidate = 3600;
@@ -26,8 +26,8 @@ function logoFor(slug: string): string | null {
 
 // Case studies stay live at /work/[slug]; they are not linked from here.
 export default function HomePage() {
-  const thoughts = listThoughts();
-  const notes = thoughts.slice(0, HOME_NOTES);
+  const thoughts = allThoughts();
+  const notes = listThoughts().slice(0, HOME_NOTES);
   const older = thoughts.length - notes.length;
 
   return (

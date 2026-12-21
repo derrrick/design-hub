@@ -5,7 +5,7 @@ import { BackLink, SiteFooter } from "@/components/back-link";
 import { DesignThought } from "@/components/design-thought";
 import { NoteRows } from "@/components/note-rows";
 import { isIsoDate } from "@/lib/format";
-import { allThoughts, getThought, headline, isFeatured, listThoughts, readMinutes } from "@/lib/thoughts";
+import { allThoughts, getThought, headline, listThoughts, readMinutes } from "@/lib/thoughts";
 
 export const revalidate = 3600;
 
@@ -22,7 +22,6 @@ export async function generateMetadata({ params }: { params: Promise<{ date: str
   return {
     title: headline(thought).replace(/\.$/, ""),
     description: "A note on product design.",
-    ...(isFeatured(thought.date) ? {} : { robots: { index: false, follow: false } }),
   };
 }
 

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 import { BackLink, SiteFooter } from "@/components/back-link";
 import { NoteRows } from "@/components/note-rows";
-import { listThoughts } from "@/lib/thoughts";
+import { allThoughts } from "@/lib/thoughts";
 
 export const revalidate = 3600;
 
@@ -11,9 +11,9 @@ export const metadata: Metadata = {
   description: "Weekly notes on where product design is heading.",
 };
 
-// The featured notes. Unlisted ones stay reachable by URL only.
+// Every note: the featured ones first, then the rest newest first.
 export default function ThoughtsPage() {
-  const thoughts = listThoughts();
+  const thoughts = allThoughts();
 
   return (
     <div className="page page--tight">

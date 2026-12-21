@@ -49,9 +49,8 @@ function readThought(file: string): Thought | null {
   }
 }
 
-// Only these notes are listed on the site, in this order. Every other note,
-// including each new weekly one, stays unlisted (reachable by URL, noindexed)
-// until its date is added here.
+// The notes shown on the home page, in this order. Every note, these first,
+// appears on /thoughts.
 export const FEATURED = ["2026-11-11", "2026-11-08", "2026-11-13", "2026-10-24"];
 
 export function isFeatured(date: string): boolean {
@@ -60,12 +59,20 @@ export function isFeatured(date: string): boolean {
 
 // The notes visitors see, in FEATURED order.
 export function listThoughts(now = new Date()): Thought[] {
-  const all = allThoughts(now);
+  const all = publishedThoughts(now);
   return FEATURED.flatMap((date) => all.filter((thought) => thought.date === date));
 }
 
-// Every published note, listed or not.
+// Every published note: featured first, then the rest newest first.
 export function allThoughts(now = new Date()): Thought[] {
+  const featured = listThoughts(now);
+  const rest = publishedThoughts(now)
+    .filter((thought) => !isFeatured(thought.date))
+    .sort((a, b) => (a.date < b.date ? 1 : -1));
+  return [...featured, ...rest];
+}
+
+function publishedThoughts(now = new Date()): Thought[] {
   const today = todayInPT(now);
   let files: string[] = [];
   try {
