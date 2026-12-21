@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-21",
+  "paragraphs": [
+    [
+      {
+        "text": "The model can draw fine. What it can't do is decide what it's drawing."
+      }
+    ],
+    [
+      {
+        "text": "You know the routine by now. The agent hands back a page that looks like every other page, and you spend the next hour deleting eyebrow text and toning down gradients until it looks like somebody chose it."
+      }
+    ],
+    [
+      {
+        "text": "A lot of this week went into automating that hour. OpenRouter released "
+      },
+      {
+        "text": "Juice 1",
+        "href": "https://x.com/OpenRouter/status/2133254955574395387"
+      },
+      {
+        "text": ", a small model pitched as a taste layer you bolt onto a frontier one, and cleanup rules and review plugins are turning up for every agent you use."
+      }
+    ],
+    [
+      {
+        "text": "Then "
+      },
+      {
+        "text": "Taste Labs",
+        "href": "https://tastelabs.com/benchmark"
+      },
+      {
+        "text": " published results that point the other way. Across 5,577 blind votes from designers, human work won 91% of direct comparisons. Models that wrote their own creative direction first got worse, winning just 35% of votes against working from the brief alone. Given a designer's references and content instead, they improved in 65% of votes, and Gemini 4 Neon's designs far below the brief's median fell from 21% to zero."
+      }
+    ],
+    [
+      {
+        "text": "So most of the cleanup is happening at the wrong end. The cheapest place to apply taste is before anything gets generated, in the pile of references and real words you'd pin to a wall on day one, and I think we've been treating that pile as prep when it's most of the design."
+      }
+    ],
+    [
+      {
+        "text": "I don't know yet what a good one looks like for a product team, or who keeps it current."
+      }
+    ],
+    [
+      {
+        "text": "Build the wall before you ask for the page."
+      }
+    ]
+  ]
+}
