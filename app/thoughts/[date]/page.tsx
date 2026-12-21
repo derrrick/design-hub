@@ -5,14 +5,14 @@ import { BackLink, SiteFooter } from "@/components/back-link";
 import { DesignThought } from "@/components/design-thought";
 import { NoteRows } from "@/components/note-rows";
 import { isIsoDate } from "@/lib/format";
-import { getThought, headline, listThoughts, readMinutes } from "@/lib/thoughts";
+import { allThoughts, getThought, headline, isFeatured, listThoughts, readMinutes } from "@/lib/thoughts";
 
 export const revalidate = 3600;
 
 const MORE = 3;
 
 export function generateStaticParams() {
-  return listThoughts().map((thought) => ({ date: thought.date }));
+  return allThoughts().map((thought) => ({ date: thought.date }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ date: string }> }): Promise<Metadata> {
@@ -22,6 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ date: str
   return {
     title: headline(thought).replace(/\.$/, ""),
     description: "A note on product design.",
+    ...(isFeatured(thought.date) ? {} : { robots: { index: false, follow: false } }),
   };
 }
 
@@ -31,10 +32,10 @@ export default async function ThoughtPage({ params }: { params: Promise<{ date: 
   const thought = getThought(date);
   if (!thought) notFound();
 
-  // "More" follows the list order (by score), wrapping to the top at the end.
+  // "More" follows the featured order, wrapping to the top at the end.
   const all = listThoughts();
   const index = all.findIndex((item) => item.date === thought.date);
-  const more = [...all.slice(index + 1), ...all.slice(0, index)].slice(0, MORE);
+  const more = (index === -1 ? all : [...all.slice(index + 1), ...all.slice(0, index)]).slice(0, MORE);
 
   return (
     <div className="page page--tight">

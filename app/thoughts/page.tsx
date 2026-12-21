@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   description: "Weekly notes on where product design is heading.",
 };
 
-// Every Thought, newest first. The home page shows the latest few and links here.
+// The featured notes. Unlisted ones stay reachable by URL only.
 export default function ThoughtsPage() {
   const thoughts = listThoughts();
 

@@ -3,51 +3,58 @@
   "paragraphs": [
     [
       {
-        "text": "The model can draw fine. What it can't do is decide what it's drawing."
+        "text": "Most of the fixes for AI design are polishing the part that was already close."
       }
     ],
     [
       {
-        "text": "You know the routine by now. The agent hands back a page that looks like every other page, and you spend the next hour deleting eyebrow text and toning down gradients until it looks like somebody chose it."
-      }
-    ],
-    [
+        "text": "Look at the rules people now hand their agents to clean up generated UI. "
+      },
       {
-        "text": "A lot of this week went into automating that hour. OpenRouter released "
+        "text": "Hewar's list",
+        "href": "https://x.com/hewarsaber/status/2133868564612329614"
+      },
+      {
+        "text": " is a good one: one typeface in three sizes, semibold at most, no sentences inside cards. "
       },
       {
         "text": "Juice 1",
         "href": "https://x.com/OpenRouter/status/2133254955574395387"
       },
       {
-        "text": ", a small model pitched as a taste layer you bolt onto a frontier one, and cleanup rules and review plugins are turning up for every agent you use."
+        "text": " goes further and sells taste as a small model you pair with a bigger one."
       }
     ],
     [
       {
-        "text": "Then "
+        "text": "All of that works on the finish, which you can always fix after the fact."
+      }
+    ],
+    [
+      {
+        "text": "The "
       },
       {
-        "text": "Taste Labs",
+        "text": "TasteBench",
         "href": "https://tastelabs.com/benchmark"
       },
       {
-        "text": " published results that point the other way. Across 5,577 blind votes from designers, human work won 91% of direct comparisons. Models that wrote their own creative direction first got worse, winning just 35% of votes against working from the brief alone. Given a designer's references and content instead, they improved in 65% of votes, and Gemini 4 Neon's designs far below the brief's median fell from 21% to zero."
+        "text": " results suggest the finish is where the gap is smallest. Designers voted blind between model output and work by professionals. On following the brief, the professionals won 68% of the time. On layout creativity they won 99% of the time, and layout was the reason voters gave most often for picking a winner."
       }
     ],
     [
       {
-        "text": "So most of the cleanup is happening at the wrong end. The cheapest place to apply taste is before anything gets generated, in the pile of references and real words you'd pin to a wall on day one, and I think we've been treating that pile as prep when it's most of the design."
+        "text": "That matches what's wrong with a weak generated page. The type is usually fine now. The trouble is that it's everyone's page, a hero and a row of cards, arranged before anyone asked what this product needs people to see first."
       }
     ],
     [
       {
-        "text": "I don't know yet what a good one looks like for a product team, or who keeps it current."
+        "text": "No lint rule catches that, because it was settled before the first pixel. I'd spend less time on the cleanup list and more on the rough boxes you draw before you ask for anything."
       }
     ],
     [
       {
-        "text": "Build the wall before you ask for the page."
+        "text": "I'd draw the boxes first and leave the font weights for later."
       }
     ]
   ]

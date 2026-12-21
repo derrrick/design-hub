@@ -37,13 +37,6 @@ function asList(paragraph: ThoughtSpan[]): ThoughtSpan[][] | null {
   });
 }
 
-// A short last line with no links is the note's sign-off; it gets the strong color.
-function isClosing(paragraph: ThoughtSpan[], index: number, count: number): boolean {
-  if (index !== count - 1) return false;
-  if (paragraph.some((span) => span.href)) return false;
-  return paragraph.map((span) => span.text).join("").trim().length <= 80;
-}
-
 export function DesignThought({ thought }: { thought: Thought }) {
   const paragraphs = bodyParagraphs(thought);
   return (
@@ -62,7 +55,7 @@ export function DesignThought({ thought }: { thought: Thought }) {
           );
         }
         return (
-          <p key={index} className={isClosing(paragraph, index, paragraphs.length) ? "closing" : undefined}>
+          <p key={index}>
             <Spans spans={paragraph} />
           </p>
         );

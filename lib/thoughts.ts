@@ -49,7 +49,23 @@ function readThought(file: string): Thought | null {
   }
 }
 
+// Only these notes are listed on the site, in this order. Every other note,
+// including each new weekly one, stays unlisted (reachable by URL, noindexed)
+// until its date is added here.
+export const FEATURED = ["2026-11-11", "2026-11-08", "2026-11-13", "2026-10-24"];
+
+export function isFeatured(date: string): boolean {
+  return FEATURED.includes(date);
+}
+
+// The notes visitors see, in FEATURED order.
 export function listThoughts(now = new Date()): Thought[] {
+  const all = allThoughts(now);
+  return FEATURED.flatMap((date) => all.filter((thought) => thought.date === date));
+}
+
+// Every published note, listed or not.
+export function allThoughts(now = new Date()): Thought[] {
   const today = todayInPT(now);
   let files: string[] = [];
   try {
@@ -74,11 +90,11 @@ function byScoreThenDate(a: Thought, b: Thought): number {
 }
 
 export function getLatestThought(now = new Date()): Thought | null {
-  return [...listThoughts(now)].sort((a, b) => (a.date < b.date ? 1 : -1))[0] ?? null;
+  return [...allThoughts(now)].sort((a, b) => (a.date < b.date ? 1 : -1))[0] ?? null;
 }
 
 export function getThought(date: string, now = new Date()): Thought | null {
-  return listThoughts(now).find((thought) => thought.date === date) ?? null;
+  return allThoughts(now).find((thought) => thought.date === date) ?? null;
 }
 
 function plain(spans: ThoughtSpan[]): string {

@@ -594,10 +594,6 @@ main:focus {
   padding-left: 20px;
 }
 
-.prose .closing {
-  color: var(--strong);
-}
-
 .empty {
   color: var(--muted);
 }
