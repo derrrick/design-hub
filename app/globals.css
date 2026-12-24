@@ -594,6 +594,11 @@ main:focus {
   padding-left: 20px;
 }
 
+/* Articles: long reads, so sections get more air than notes do. */
+.article .prose h2:not(:first-child) {
+  margin-top: 34px;
+}
+
 .empty {
   color: var(--muted);
 }

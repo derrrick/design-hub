@@ -8,6 +8,7 @@ import { SiteFooter } from "@/components/back-link";
 import { ExternalLink } from "@/components/external-link";
 import { LocalTime } from "@/components/local-time";
 import { NoteRows } from "@/components/note-rows";
+import { listArticles } from "@/lib/articles";
 import { site } from "@/lib/site";
 import { allThoughts, listThoughts } from "@/lib/thoughts";
 import { experience, sideProjects } from "@/lib/work";
@@ -26,6 +27,7 @@ function logoFor(slug: string): string | null {
 
 // Case studies stay live at /work/[slug]; they are not linked from here.
 export default function HomePage() {
+  const articles = listArticles();
   const thoughts = allThoughts();
   const notes = listThoughts().slice(0, HOME_NOTES);
   const older = thoughts.length - notes.length;
@@ -73,7 +75,22 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section id="thoughts" className="section appear" aria-labelledby="notes-h" style={{ ["--d" as string]: "270ms" }}>
+      {articles.length > 0 ? (
+        <section id="articles" className="section appear" aria-labelledby="articles-h" style={{ ["--d" as string]: "270ms" }}>
+          <h2 id="articles-h" className="label">
+            Articles
+          </h2>
+          <div className="rows rows--between">
+            {articles.map((article) => (
+              <Link key={article.slug} href={`/articles/${article.slug}`} className="row">
+                <span>{article.title}</span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      ) : null}
+
+      <section id="thoughts" className="section appear" aria-labelledby="notes-h" style={{ ["--d" as string]: "340ms" }}>
         <h2 id="notes-h" className="label">
           Thoughts
         </h2>
@@ -89,7 +106,7 @@ export default function HomePage() {
         ) : null}
       </section>
 
-      <section id="experience" className="section appear" aria-labelledby="exp-h" style={{ ["--d" as string]: "340ms" }}>
+      <section id="experience" className="section appear" aria-labelledby="exp-h" style={{ ["--d" as string]: "410ms" }}>
         <h2 id="exp-h" className="label">
           Experience
         </h2>
@@ -111,7 +128,7 @@ export default function HomePage() {
         </ul>
       </section>
 
-      <section className="stack appear" aria-labelledby="connect-h" style={{ ["--d" as string]: "410ms" }}>
+      <section className="stack appear" aria-labelledby="connect-h" style={{ ["--d" as string]: "480ms" }}>
         <h2 id="connect-h" className="label">
           Connect
         </h2>
