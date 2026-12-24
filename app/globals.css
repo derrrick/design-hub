@@ -340,12 +340,12 @@ main:focus {
   filter: grayscale(1);
 }
 
-/* Name under the avatar, 16px above the intro (56px page gap less 40). */
+/* Name under the avatar, 24px above the intro (56px page gap less 32). */
 .intro-head {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  margin-bottom: -40px;
+  margin-bottom: -32px;
 }
 
 /* Rows */
